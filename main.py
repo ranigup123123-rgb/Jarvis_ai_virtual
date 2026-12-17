@@ -7,7 +7,7 @@ import os
 from openai import OpenAI
 
 ai_client = OpenAI(
-    api_key=os.getenv("key_QR4k71UyQTXV46zd")
+    api_key=os.getenv("OPENAI_API_KEY")
 )
 
 # pip install pocketsphinix
@@ -25,7 +25,7 @@ def aiprocess(command):
 
     try:
         completion = ai_client.chat.completions.create(
-            model="gpt-6.3-astra",
+            model="gpt-4o-mini",
             messages=[
                 {
                     "role": "system",
